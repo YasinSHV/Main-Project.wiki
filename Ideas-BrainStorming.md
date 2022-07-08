@@ -1,8 +1,7 @@
 **Welcome to the Main-Project wiki!**
 **By YasinSH and ElyasTH**
 
--First Impression: 
-* Block breaking
+-First Impression: Block breaking
 
 
 **-Environment:**
@@ -19,7 +18,7 @@
 
 
 **-Color Theme:**
-SynthWave Sunset Color Palette.
+* SynthWave Sunset Color Palette.
 
 **-Sound and Music:**
 * Retro Sound Effects
