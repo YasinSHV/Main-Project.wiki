@@ -6,7 +6,7 @@ Block breaking
 
 
 **-Environment:**
-Oasis desert synthWave
+* Oasis desert synthWave
 
 **-Feel:**
 Fast-paced action
