@@ -12,7 +12,7 @@ Oasis desert synthWave
 Fast-paced action
 
 
-** - Goal:**
+**-Goal:**
 -Break all blocks
 -Survive (And Maybe Wave Based)
 
