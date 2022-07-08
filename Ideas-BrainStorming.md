@@ -2,14 +2,14 @@
 **By YasinSH and ElyasTH**
 
 -First Impression: 
-Block breaking
+* Block breaking
 
 
 **-Environment:**
 * Oasis desert synthWave
 
 **-Feel:**
-Fast-paced action
+* Fast-paced action
 
 
 **-Goal:**
