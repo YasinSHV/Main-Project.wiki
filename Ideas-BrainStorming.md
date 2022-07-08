@@ -21,6 +21,11 @@ Fast-paced action
 **-Color Theme:**
 SynthWave Sunset Color Palette.
 
+**-Sound and Music:**
+* Retro Sound Effects
+* Dark synth-rock, Glitch music
+
+
 **Gameplay Feature Ideas:**
 - Life (3 base Lives, can be lost by losing the ball, can be lost when a brick passes(remove three rows and continue ), (Health bar, can regenerate, loses 1 life if heath bar empties))
 
