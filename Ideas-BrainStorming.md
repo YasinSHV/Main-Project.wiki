@@ -26,7 +26,7 @@
 
 
 **Gameplay Feature Ideas:**
-- Life (3 base Lives, can be lost by losing the ball, can be lost when a brick passes(remove three rows and continue ), (Health bar, can regenerate, loses 1 life if heath bar empties))
+- Life (3 base Lives, can be lost by losing the ball, can be lost when a brick passes(remove three rows and continue ), (Health bar, can regenerate, loses 1 life if health bar empties))
 
 - Power-ups (Fireball Ambush, Explosive Ball, Lock and Launch, Slow Motion
 , Add Balls,  Extend Plate)
