@@ -13,8 +13,8 @@ Fast-paced action
 
 
 **-Goal:**
--Break all blocks
--Survive (And Maybe Wave Based)
+* Break all blocks
+* Survive (And Maybe Wave Based)
 
 
 
@@ -35,4 +35,4 @@ SynthWave Sunset Color Palette.
 
 - OverTime Effect(Increase Special Blocks, Increase Speed Slightly, Increase Block Density(Comes With Increase of power-ups drop rate))
 
-Right and Left Obstacles.
+* Right and Left Obstacles.
