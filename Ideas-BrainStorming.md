@@ -1,6 +1,5 @@
-**Welcome to the Main-Project wiki!**
-
-**By YasinSH and ElyasTH**
+****Welcome to the Main-Project wiki!****
+****By YasinSH and ElyasTH****
 
 **-First Impression: **
 Block breaking
@@ -13,8 +12,8 @@ Oasis desert synthWave
 Fast-paced action
 
 
-**-Goal:**
--Break all blocks.
+**- Goal:**
+-Break all blocks
 -Survive (And Maybe Wave Based)
 
 
